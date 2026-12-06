@@ -1,0 +1,38 @@
+
+.container {
+  width: 100%;
+  max-width: 550px;
+  margin: 50px auto;
+  padding: 30px;
+  background-color: #ffffff;
+  border-radius: 16px;
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.15);
+}
+
+.title {
+  margin: 0 0 10px;
+  text-align: center;
+  font-size: 32px;
+  font-weight: 700;
+  color: #222;
+  text-transform: capitalize;
+}
+
+.count {
+  margin-bottom: 25px;
+  text-align: center;
+  font-size: 15px;
+  color: #777;
+}
+
+@media (max-width: 600px) {
+  .container {
+    width: calc(100% - 30px);
+    margin: 20px auto;
+    padding: 20px;
+  }
+
+  .title {
+    font-size: 26px;
+  }
+}
